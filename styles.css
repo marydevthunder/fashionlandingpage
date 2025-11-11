@@ -1,0 +1,226 @@
+/* Tailwind CSS */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom CSS Variables */
+:root {
+  --gold: #d4af37;
+  --gold-dark: #b8860b;
+  --beige: #f5f5dc;
+}
+
+/* ShadCN-like Components */
+.shadcn-btn {
+  @apply px-4 py-2 rounded-lg font-medium transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2;
+}
+
+.shadcn-card {
+  @apply bg-white rounded-lg shadow-md border border-gray-200;
+}
+
+.shadcn-input, .shadcn-textarea {
+  @apply w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-gold focus:border-transparent;
+}
+
+.shadcn-form {
+  @apply space-y-4;
+}
+
+/* Animations */
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in-up.animate {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.collection-card:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+
+.collection-card:hover .view-details-btn {
+  opacity: 1;
+}
+
+/* Navbar Scroll Effect */
+.navbar-scrolled {
+  background-color: white !important;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-scrolled .nav-link {
+  color: #333 !important;
+}
+
+/* Modal Styles */
+.modal {
+  display: none;
+}
+
+.modal.show {
+  display: flex;
+}
+
+/* Toast Styles */
+.toast.show {
+  transform: translateY(0);
+}
+
+/* Dark Mode */
+.dark {
+  --tw-bg-opacity: 1;
+  background-color: rgb(17 24 39 / var(--tw-bg-opacity));
+  --tw-text-opacity: 1;
+  color: rgb(243 244 246 / var(--tw-text-opacity));
+}
+
+.dark body {
+  background-color: rgb(17 24 39);
+  color: rgb(243 244 246);
+}
+
+.dark section {
+  background-color: rgb(17 24 39);
+  color: rgb(243 244 246);
+}
+
+.dark .bg-white {
+  background-color: rgb(31 41 55);
+  color: rgb(243 244 246);
+}
+
+.dark .bg-gray-50 {
+  background-color: rgb(31 41 55);
+  color: rgb(243 244 246);
+}
+
+.dark .bg-gray-100 {
+  background-color: rgb(55 65 81);
+  color: rgb(243 244 246);
+}
+
+.dark .text-gray-900 {
+  color: rgb(243 244 246);
+}
+
+.dark .text-gray-800 {
+  color: rgb(243 244 246);
+}
+
+.dark .text-gray-600 {
+  color: rgb(156 163 175);
+}
+
+.dark .shadcn-card {
+  background-color: rgb(31 41 55);
+  border-color: rgb(75 85 99);
+  color: rgb(243 244 246);
+}
+
+.dark .shadcn-input, .dark .shadcn-textarea {
+  background-color: rgb(31 41 55);
+  border-color: rgb(75 85 99);
+  color: rgb(243 244 246);
+}
+
+.dark .shadcn-btn {
+  background-color: var(--gold);
+  color: white;
+}
+
+.dark .social-icon {
+  color: rgb(156 163 175);
+}
+
+/* Chatbot Styles */
+#chatbot-modal {
+  transition: all 0.3s ease-in-out;
+}
+
+#chat-messages .text-left {
+  text-align: left;
+}
+
+#chat-messages .text-right {
+  text-align: right;
+}
+
+#chat-messages .bg-gray-100 {
+  background-color: #f3f4f6;
+}
+
+.dark #chat-messages .bg-gray-100 {
+  background-color: #374151;
+}
+
+#chat-messages .bg-gold {
+  background-color: var(--gold);
+}
+
+.typing-indicator {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border: 3px solid #f3f4f6;
+  border-radius: 50%;
+  border-top-color: var(--gold);
+  animation: spin 1s ease-in-out infinite;
+}
+
+.dark .typing-indicator {
+  border-color: #374151;
+  border-top-color: var(--gold);
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .testimonial-card {
+    min-width: 280px;
+  }
+}
+
+/* Loading Spinner */
+#loading-spinner {
+  z-index: 9999;
+}
+
+/* Back to Top Button */
+#back-to-top.show {
+  opacity: 1;
+}
+
+/* Custom Fonts */
+.font-serif {
+  font-family: 'Playfair Display', serif;
+}
+
+.font-sans {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Utility Classes */
+.text-gold {
+  color: var(--gold);
+}
+
+.bg-gold {
+  background-color: var(--gold);
+}
+
+.hover\:bg-gold-dark:hover {
+  background-color: var(--gold-dark);
+}
+
+.focus\:ring-gold:focus {
+  --tw-ring-color: var(--gold);
+}

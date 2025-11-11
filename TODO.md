@@ -1,0 +1,5 @@
+- [ ] Move dark mode toggle to navbar with sun/moon icon.
+- [ ] Add floating chatbot button and modal to HTML.
+- [ ] Update styles.css for chatbot UI and dark mode adaptations.
+- [ ] Update script.js for dark mode persistence in localStorage and chatbot functionality with simulated AI responses.
+- [ ] Test the updated features.
